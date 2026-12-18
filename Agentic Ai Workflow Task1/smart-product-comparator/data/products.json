@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "disclaimer": "All prices, ratings, and specifications in this dataset are illustrative sample data for local educational comparison — not live market prices.",
+    "currency": "INR",
+    "currency_symbol": "₹"
+  },
+  "products": [
+    {
+      "id": "sm-iphone-15",
+      "name": "Apple iPhone 15 (Sample)",
+      "brand": "Apple",
+      "category": "Smartphones",
+      "price": 69900,
+      "is_sample": true,
+      "rating": 4.7,
+      "warranty": "1 Year Manufacturer Warranty",
+      "specifications": {
+        "Processor": "Apple A16 Bionic (6-core)",
+        "RAM": "6 GB",
+        "Storage": "128 GB",
+        "Camera": "48 MP Main OIS + 12 MP Ultrawide",
+        "Battery": "3349 mAh",
+        "Display": "6.1 inch Super Retina XDR OLED",
+        "Refresh Rate": "60 Hz",
+        "Charging": "20 W USB-C",
+        "Weight": "171 g"
+      },
+      "features": ["Dynamic Island", "Optical Image Stabilization (OIS)", "IP68 Water Resistance", "4K Dolby Vision Video", "Ceramic Shield"]
+    },
+    {
+      "id": "sm-galaxy-s24",
+      "name": "Samsung Galaxy S24 (Sample)",
+      "brand": "Samsung",
+      "category": "Smartphones",
+      "price": 64999,
+      "is_sample": true,
+      "rating": 4.6,
+      "warranty": "1 Year Manufacturer Warranty",
+      "specifications": {
+        "Processor": "Exynos 2400 (10-core)",
+        "RAM": "8 GB",
+        "Storage": "256 GB",
+        "Camera": "50 MP Main OIS + 12 MP Ultrawide + 10 MP Telephoto",
+        "Battery": "4000 mAh",
+        "Display": "6.2 inch Dynamic AMOLED 2X",
+        "Refresh Rate": "120 Hz",
+        "Charging": "25 W Fast Charging",
+        "Weight": "167 g"
+      },
+      "features": ["120Hz LTPO AMOLED", "3x Optical Telephoto", "IP68 Water Resistance", "Wireless Charging", "7 Years OS Updates"]
+    },
+    {
+      "id": "sm-pixel-8a",
+      "name": "Google Pixel 8a (Sample)",
+      "brand": "Google",
+      "category": "Smartphones",
+      "price": 49999,
+      "is_sample": true,
+      "rating": 4.5,
+      "warranty": "1 Year Manufacturer Warranty",
+      "specifications": {
+        "Processor": "Google Tensor G3 (9-core)",
+        "RAM": "8 GB",
+        "Storage": "128 GB",
+        "Camera": "64 MP Main OIS + 13 MP Ultrawide",
+        "Battery": "4492 mAh",
+        "Display": "6.1 inch Actua OLED",
+        "Refresh Rate": "120 Hz",
+        "Charging": "18 W Wired + Wireless",
+        "Weight": "188 g"
+      },
+      "features": ["Clean Stock Android", "Computational Night Sight", "OIS Camera", "IP67 Protection", "7 Years Updates"]
+    },
+    {
+      "id": "sm-oneplus-12r",
+      "name": "OnePlus 12R 5G (Sample)",
+      "brand": "OnePlus",
+      "category": "Smartphones",
+      "price": 39999,
+      "is_sample": true,
+      "rating": 4.5,
+      "warranty": "1 Year Manufacturer Warranty",
+      "specifications": {
+        "Processor": "Snapdragon 8 Gen 2 (8-core)",
+        "RAM": "16 GB",
+        "Storage": "256 GB",
+        "Camera": "50 MP Sony IMX890 OIS + 8 MP Ultrawide",
+        "Battery": "5500 mAh",
+        "Display": "6.78 inch LTPO4 AMOLED",
+        "Refresh Rate": "120 Hz",
+        "Charging": "100 W SuperVOOC",
+        "Weight": "207 g"
+      },
+      "features": ["100W Ultra-Fast Charging", "16GB LPDDR5X RAM", "Cryo-Velocity Cooling", "5500mAh Battery", "Dolby Vision"]
+    },
+    {
+      "id": "lp-dell-inspiron-15",
+      "name": "Dell Inspiron 15 3530 (Sample)",
+      "brand": "Dell",
+      "category": "Laptops",
+      "price": 56990,
+      "is_sample": true,
+      "rating": 4.3,
+      "warranty": "1 Year Onsite Warranty",
+      "specifications": {
+        "Processor": "Intel Core i5-1335U (10 cores, 12 threads)",
+        "RAM": "16 GB DDR4",
+        "Storage": "512 GB NVMe SSD",
+        "GPU": "Intel Iris Xe Integrated Graphics",
+        "Battery": "41 Wh",
+        "Display": "15.6 inch FHD IPS 120Hz",
+        "Weight": "1.62 kg"
+      },
+      "features": ["120Hz Anti-Glare Display", "Full-size Numeric Keyboard", "USB-C + HDMI + SD Reader", "ExpressCharge"]
+    },
+    {
+      "id": "lp-hp-pavilion-15",
+      "name": "HP Pavilion 15 Ryzen 5 (Sample)",
+      "brand": "HP",
+      "category": "Laptops",
+      "price": 58490,
+      "is_sample": true,
+      "rating": 4.4,
+      "warranty": "1 Year Onsite Warranty",
+      "specifications": {
+        "Processor": "AMD Ryzen 5 7530U (6 cores, 12 threads)",
+        "RAM": "16 GB DDR4",
+        "Storage": "512 GB PCIe NVMe SSD",
+        "GPU": "AMD Radeon Integrated Graphics",
+        "Battery": "41 Wh",
+        "Display": "15.6 inch FHD IPS Micro-Edge",
+        "Weight": "1.75 kg"
+      },
+      "features": ["Backlit Keyboard", "B&O Dual Speakers", "USB-C Power Delivery", "HP Fast Charge"]
+    },
+    {
+      "id": "lp-lenovo-ideapad-slim5",
+      "name": "Lenovo IdeaPad Slim 5 (Sample)",
+      "brand": "Lenovo",
+      "category": "Laptops",
+      "price": 62990,
+      "is_sample": true,
+      "rating": 4.6,
+      "warranty": "1 Year Premium Care + ADP",
+      "specifications": {
+        "Processor": "AMD Ryzen 7 7730U (8 cores, 16 threads)",
+        "RAM": "16 GB DDR4",
+        "Storage": "512 GB NVMe SSD",
+        "GPU": "AMD Radeon Integrated Graphics",
+        "Battery": "56.6 Wh",
+        "Display": "14 inch FHD IPS 300 nits",
+        "Weight": "1.46 kg"
+      },
+      "features": ["Aluminum Chassis", "FHD IR Camera + Privacy Shutter", "2x USB-C Full Function", "MIL-STD-810H Tested"]
+    },
+    {
+      "id": "lp-asus-tuf-f15",
+      "name": "ASUS TUF Gaming F15 (Sample)",
+      "brand": "ASUS",
+      "category": "Laptops",
+      "price": 67990,
+      "is_sample": true,
+      "rating": 4.5,
+      "warranty": "1 Year Global Warranty",
+      "specifications": {
+        "Processor": "Intel Core i5-12500H (12 cores, 16 threads)",
+        "RAM": "16 GB DDR4 (Upgradeable to 32 GB)",
+        "Storage": "512 GB PCIe 4.0 NVMe SSD",
+        "GPU": "NVIDIA GeForce RTX 3050 4GB Dedicated",
+        "Battery": "90 Wh",
+        "Display": "15.6 inch FHD 144Hz IPS",
+        "Weight": "2.2 kg"
+      },
+      "features": ["Dedicated RTX 3050 GPU", "Dual Empty RAM/SSD Expansion", "90Wh High-Capacity Battery", "Dual Fan Arc Flow Cooling"]
+    },
+    {
+      "id": "lp-macbook-air-m2",
+      "name": "Apple MacBook Air M2 (Sample)",
+      "brand": "Apple",
+      "category": "Laptops",
+      "price": 89900,
+      "is_sample": true,
+      "rating": 4.8,
+      "warranty": "1 Year Limited Warranty",
+      "specifications": {
+        "Processor": "Apple M2 (8-core CPU)",
+        "RAM": "8 GB Unified",
+        "Storage": "256 GB SSD",
+        "GPU": "Apple 8-core Integrated GPU",
+        "Battery": "52.6 Wh",
+        "Display": "13.6 inch Liquid Retina 500 nits",
+        "Weight": "1.24 kg"
+      },
+      "features": ["Fanless Silent Design", "MagSafe 3 + 2x Thunderbolt", "500 nits P3 Display", "Up to 18h Battery"]
+    },
+    {
+      "id": "au-sony-wh1000xm5",
+      "name": "Sony WH-1000XM5 (Sample)",
+      "brand": "Sony",
+      "category": "Headphones",
+      "price": 26990,
+      "is_sample": true,
+      "rating": 4.8,
+      "warranty": "1 Year Warranty",
+      "specifications": {
+        "Battery Life": "30 hours (ANC On)",
+        "Connectivity": "Bluetooth 5.2 + 3.5mm AUX + Multipoint",
+        "Noise Cancellation": "Flagship Adaptive ANC (8 Mics)",
+        "Driver Size": "30 mm",
+        "Weight": "250 g",
+        "Microphone": "4 Beamforming AI Noise-Cancelling Mics"
+      },
+      "features": ["LDAC High-Res Codec", "Multipoint 2-Device Pairing", "Speak-to-Chat", "Quick Charge (3 min = 3 hrs)"]
+    },
+    {
+      "id": "au-bose-qc",
+      "name": "Bose QuietComfort Wireless (Sample)",
+      "brand": "Bose",
+      "category": "Headphones",
+      "price": 24900,
+      "is_sample": true,
+      "rating": 4.7,
+      "warranty": "1 Year Warranty",
+      "specifications": {
+        "Battery Life": "24 hours",
+        "Connectivity": "Bluetooth 5.1 + 2.5mm/3.5mm Cable + Multipoint",
+        "Noise Cancellation": "Active ANC + Aware Mode",
+        "Driver Size": "40 mm",
+        "Weight": "240 g",
+        "Microphone": "Built-in Dual Call Mic"
+      },
+      "features": ["Plush Over-Ear Comfort", "Adjustable EQ", "Multipoint Connection", "Foldable Travel Case"]
+    },
+    {
+      "id": "au-jbl-tune-770nc",
+      "name": "JBL Tune 770NC (Sample)",
+      "brand": "JBL",
+      "category": "Headphones",
+      "price": 5999,
+      "is_sample": true,
+      "rating": 4.4,
+      "warranty": "1 Year Warranty",
+      "specifications": {
+        "Battery Life": "70 hours (ANC Off) / 44 hours (ANC On)",
+        "Connectivity": "Bluetooth 5.3 + 3.5mm AUX + Multipoint",
+        "Noise Cancellation": "Adaptive Noise Cancelling",
+        "Driver Size": "40 mm",
+        "Weight": "232 g",
+        "Microphone": "VoiceAware Dual Mic"
+      },
+      "features": ["70h Marathon Battery", "Bluetooth 5.3 LE Audio", "JBL Pure Bass Sound", "Foldable Lightweight"]
+    },
+    {
+      "id": "au-boat-nirvana-751",
+      "name": "boAt Nirvana 751 ANC (Sample)",
+      "brand": "boAt",
+      "category": "Headphones",
+      "price": 3999,
+      "is_sample": true,
+      "rating": 4.2,
+      "warranty": "1 Year Warranty",
+      "specifications": {
+        "Battery Life": "65 hours (54 hours ANC On)",
+        "Connectivity": "Bluetooth 5.0 + AUX",
+        "Noise Cancellation": "Hybrid ANC (33 dB)",
+        "Driver Size": "40 mm",
+        "Weight": "285 g",
+        "Microphone": "ENx Clear Call Mic"
+      },
+      "features": ["Hybrid 33dB ANC", "ASAP Fast Charge", "Ambient Mode", "Budget Friendly"]
+    },
+    {
+      "id": "ha-samsung-fridge-324l",
+      "name": "Samsung 324L Convertible Refrigerator (Sample)",
+      "brand": "Samsung",
+      "category": "Home Appliances",
+      "price": 34490,
+      "is_sample": true,
+      "rating": 4.5,
+      "warranty": "1 Year Comprehensive + 20 Years Compressor",
+      "specifications": {
+        "Capacity": "324 L",
+        "Energy Rating": "3 Star",
+        "Power Consumption": "210 kWh/year",
+        "Motor / Compressor": "Digital Inverter Compressor",
+        "Noise Level": "38 dB",
+        "Type": "Double Door Frost Free"
+      },
+      "features": ["5-in-1 Convertible Modes", "Twin Cooling Plus", "Stabilizer Free Operation", "20-Year Compressor Warranty"]
+    },
+    {
+      "id": "ha-whirlpool-fridge-308l",
+      "name": "Whirlpool 308L Intellifresh Refrigerator (Sample)",
+      "brand": "Whirlpool",
+      "category": "Home Appliances",
+      "price": 31990,
+      "is_sample": true,
+      "rating": 4.4,
+      "warranty": "1 Year Comprehensive + 10 Years Compressor",
+      "specifications": {
+        "Capacity": "308 L",
+        "Energy Rating": "3 Star",
+        "Power Consumption": "224 kWh/year",
+        "Motor / Compressor": "Adaptive Intelligence Inverter",
+        "Noise Level": "40 dB",
+        "Type": "Double Door Frost Free"
+      },
+      "features": ["6th Sense DeepFreeze", "Microblock Antimicrobial", "Up to 15 Days Garden Freshness", "Stabilizer Free"]
+    },
+    {
+      "id": "ha-lg-washer-7kg",
+      "name": "LG 7kg Front Load Washing Machine (Sample)",
+      "brand": "LG",
+      "category": "Home Appliances",
+      "price": 29990,
+      "is_sample": true,
+      "rating": 4.6,
+      "warranty": "2 Years Comprehensive + 10 Years Motor",
+      "specifications": {
+        "Capacity": "7 kg",
+        "Energy Rating": "5 Star",
+        "Power Consumption": "180 kWh/year",
+        "Motor / Compressor": "AI Direct Drive Inverter Motor",
+        "Spin Speed": "1200 RPM",
+        "Noise Level": "52 dB",
+        "Type": "Front Load Automatic"
+      },
+      "features": ["5-Star Energy Efficiency", "Hygiene Steam Wash", "In-built Heater", "1200 RPM Fast Spin"]
+    },
+    {
+      "id": "fn-ergo-chair-pro",
+      "name": "ErgoFlex Mesh Office Chair Pro (Sample)",
+      "brand": "ErgoFlex",
+      "category": "Furniture",
+      "price": 12499,
+      "is_sample": true,
+      "rating": 4.5,
+      "warranty": "3 Years Warranty",
+      "specifications": {
+        "Max Load Capacity": "135 kg",
+        "Material": "Breathable Korean Mesh + Aluminum Base",
+        "Lumbar Support": "Dynamic 3D Adjustable",
+        "Recline Angle": "135 degrees",
+        "Weight": "16.5 kg"
+      },
+      "features": ["3D Adjustable Armrests", "4-Lock Synchro Tilt", "Breathable Mesh Back", "Headrest Included"]
+    },
+    {
+      "id": "fn-workmate-chair-lite",
+      "name": "WorkMate High-Back Task Chair (Sample)",
+      "brand": "WorkMate",
+      "category": "Furniture",
+      "price": 7999,
+      "is_sample": true,
+      "rating": 4.1,
+      "warranty": "1 Year Warranty",
+      "specifications": {
+        "Max Load Capacity": "110 kg",
+        "Material": "Nylon Mesh + Plastic Base",
+        "Lumbar Support": "Fixed Lumbar Cushion",
+        "Recline Angle": "115 degrees",
+        "Weight": "12.0 kg"
+      },
+      "features": ["Lightweight Frame", "Budget Ergonomic Design", "Height Adjustable Gas Lift"]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{% extends "index.html" %}
+{% block title %}Browse Products — Smart Comparator{% endblock %}
+{% block page_heading %}Browse & Add Products{% endblock %}
+{% block page_subtitle %}Explore illustrative sample products across any category or add custom manual products for comparison.{% endblock %}
+
+{% block content %}
+<div class="alert-box alert-info">
+  ℹ️ Sample dataset prices and ratings are <strong>illustrative sample data</strong> for comparison testing — not live market prices.
+</div>
+
+<div class="glass-card mb-2">
+  <div class="grid-3">
+    <div>
+      <label for="browseCategorySelect">Filter by Category</label>
+      <select id="browseCategorySelect">
+        <option value="All">All Categories</option>
+      </select>
+    </div>
+    <div>
+      <label for="browseSearchInput">Search Products / Brands / Features</label>
+      <input type="text" id="browseSearchInput" placeholder="e.g., Pixel, Ryzen, ANC, Refrigerator..." />
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:0.5rem;">
+      <button class="btn btn-primary" onclick="window.loadProductsPage()">Apply Filter</button>
+      <button class="btn btn-teal" onclick="document.getElementById('manualProductModal').scrollIntoView({behavior:'smooth'})">+ Add Manual Product</button>
+    </div>
+  </div>
+</div>
+
+<div id="productsGrid" class="grid-3 mb-3"></div>
+
+<div class="glass-card" id="manualProductModal">
+  <h3 style="margin-top:0;">➕ Add Manual Product (Any Category)</h3>
+  <div id="manualProductMsg"></div>
+  <div class="grid-3 mb-1">
+    <div>
+      <label>Product Name *</label>
+      <input type="text" id="manName" placeholder="e.g., ThinkPad X1 Carbon" />
+    </div>
+    <div>
+      <label>Category *</label>
+      <input type="text" id="manCategory" placeholder="e.g., Laptops, Smartphones, Cameras..." />
+    </div>
+    <div>
+      <label>Brand</label>
+      <input type="text" id="manBrand" placeholder="e.g., Lenovo" />
+    </div>
+  </div>
+  <div class="grid-3 mb-1">
+    <div>
+      <label>Price (₹, optional)</label>
+      <input type="number" id="manPrice" placeholder="e.g., 75000" min="0" />
+    </div>
+    <div>
+      <label>Rating (0–5, optional)</label>
+      <input type="number" id="manRating" placeholder="e.g., 4.6" min="0" max="5" step="0.1" />
+    </div>
+    <div>
+      <label>Warranty (optional)</label>
+      <input type="text" id="manWarranty" placeholder="e.g., 2 Years Onsite" />
+    </div>
+  </div>
+  <div class="mb-1">
+    <label>Key Features (comma-separated)</label>
+    <input type="text" id="manFeatures" placeholder="e.g., Lightweight Carbon Body, Thunderbolt 4, Backlit Keyboard" />
+  </div>
+  <div class="mb-1">
+    <div class="flex-between mb-1">
+      <label style="margin:0;">Dynamic Specifications (Key / Value)</label>
+      <button type="button" class="btn btn-outline btn-sm" onclick="window.addManualSpecRow()">+ Add Spec Row</button>
+    </div>
+    <div id="manualSpecRows" style="display:flex;flex-direction:column;gap:0.45rem;"></div>
+  </div>
+  <div class="flex-gap mt-2">
+    <button type="button" class="btn btn-primary" onclick="window.submitManualProduct(false)">Save to Dataset</button>
+    <button type="button" class="btn btn-teal" onclick="window.submitManualProduct(true)">Save & Add to Compare Tray</button>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.initProductsPage) window.initProductsPage();
+});
+</script>
+{% endblock %}

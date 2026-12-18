@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "note": "Configurable category rules and specification scoring preferences. New categories can be added without modifying engine code.",
+    "default_direction": "higher_better"
+  },
+  "categories": {
+    "Smartphones": {
+      "icon": "smartphone",
+      "description": "Mobile phones evaluated on camera, chipset, RAM, storage, battery, and display.",
+      "default_weights": { "price": 30, "performance": 35, "features": 35 },
+      "key_specs": ["Processor", "RAM", "Storage", "Camera", "Battery", "Display", "Charging"],
+      "spec_directions": {
+        "ram": "higher_better",
+        "storage": "higher_better",
+        "battery": "higher_better",
+        "charging": "higher_better",
+        "display": "higher_better",
+        "refresh_rate": "higher_better",
+        "camera": "higher_better",
+        "weight": "lower_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Processor", "RAM", "Storage", "Battery", "Charging", "Refresh Rate"]
+    },
+    "Laptops": {
+      "icon": "laptop",
+      "description": "Notebooks and ultrabooks evaluated on CPU, RAM, SSD storage, GPU, battery, display, and portability.",
+      "default_weights": { "price": 30, "performance": 40, "features": 30 },
+      "key_specs": ["Processor", "RAM", "Storage", "GPU", "Battery", "Display", "Weight"],
+      "spec_directions": {
+        "ram": "higher_better",
+        "storage": "higher_better",
+        "battery": "higher_better",
+        "display": "higher_better",
+        "weight": "lower_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Processor", "RAM", "Storage", "GPU", "Battery"]
+    },
+    "Headphones": {
+      "icon": "headphones",
+      "description": "Wireless and wired audio gear evaluated on battery life, ANC, driver size, connectivity, and weight.",
+      "default_weights": { "price": 30, "performance": 30, "features": 40 },
+      "key_specs": ["Battery Life", "Connectivity", "Noise Cancellation", "Driver Size", "Weight", "Microphone"],
+      "spec_directions": {
+        "battery life": "higher_better",
+        "battery": "higher_better",
+        "driver size": "higher_better",
+        "anc depth": "higher_better",
+        "weight": "lower_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Battery Life", "Driver Size", "Noise Cancellation", "Connectivity"]
+    },
+    "Home Appliances": {
+      "icon": "home",
+      "description": "Refrigerators, washing machines, and home equipment evaluated on energy rating, capacity, power, and warranty.",
+      "default_weights": { "price": 35, "performance": 35, "features": 30 },
+      "key_specs": ["Capacity", "Energy Rating", "Power Consumption", "Motor / Compressor", "Noise Level"],
+      "spec_directions": {
+        "capacity": "higher_better",
+        "energy rating": "higher_better",
+        "power consumption": "lower_better",
+        "annual energy": "lower_better",
+        "noise level": "lower_better",
+        "spin speed": "higher_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Capacity", "Energy Rating", "Power Consumption", "Motor / Compressor", "Spin Speed"]
+    },
+    "Furniture": {
+      "icon": "chair",
+      "description": "Office chairs and ergonomic furniture evaluated on weight capacity, adjustability, material, and warranty.",
+      "default_weights": { "price": 35, "performance": 30, "features": 35 },
+      "key_specs": ["Max Load Capacity", "Material", "Lumbar Support", "Recline Angle", "Weight"],
+      "spec_directions": {
+        "max load capacity": "higher_better",
+        "recline angle": "higher_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Max Load Capacity", "Recline Angle", "Lumbar Support"]
+    },
+    "Tablets": {
+      "icon": "tablet",
+      "description": "Tablets evaluated on display, processor, RAM, storage, battery, and stylus support.",
+      "default_weights": { "price": 30, "performance": 35, "features": 35 },
+      "key_specs": ["Processor", "RAM", "Storage", "Display", "Battery", "Stylus Support"],
+      "spec_directions": {
+        "ram": "higher_better",
+        "storage": "higher_better",
+        "battery": "higher_better",
+        "display": "higher_better",
+        "weight": "lower_better",
+        "price": "lower_better"
+      },
+      "performance_specs": ["Processor", "RAM", "Storage", "Battery"]
+    }
+  }
+}

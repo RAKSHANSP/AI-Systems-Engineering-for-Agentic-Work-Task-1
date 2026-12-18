@@ -1,0 +1,53 @@
+{% extends "index.html" %}
+{% block title %}Parallelization — Smart Comparator{% endblock %}
+{% block page_heading %}Workflow 3: Concurrent Parallelization{% endblock %}
+{% block page_subtitle %}Executes Price, Performance, and Feature & Quality agents simultaneously using Python ThreadPoolExecutor, then merges via a Result Aggregator.{% endblock %}
+
+{% block content %}
+<div class="glass-card mb-2">
+  <div class="flex-between">
+    <div>
+      <h3 style="margin:0;">Run 3 Concurrent Analysis Agents</h3>
+      <p style="margin:0.25rem 0 0;color:#94a3b8;font-size:0.85rem;">
+        Independent workers run in parallel on the identical product dataset and merge in the Result Aggregator.
+      </p>
+    </div>
+    <div class="flex-gap">
+      <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.loadPreset('laptops', 'parallel')">Preset: 3 Laptops</button>
+      <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.loadPreset('smartphones', 'parallel')">Preset: Smartphones</button>
+      <button class="btn btn-primary" onclick="window.WorkflowPages.runParallelization()">⚡ Run Concurrent Agents</button>
+    </div>
+  </div>
+  <div id="parallelSelectedInfo" class="flex-gap mt-1"></div>
+  <div id="parallelErrorBox" class="mt-1"></div>
+</div>
+
+<div id="parallelResultArea" style="display:none;">
+  <div class="grid-3 mb-2" id="parallelTelemetryRow"></div>
+  <div id="parallelAggregatorBanner" class="winner-banner"></div>
+
+  <div class="grid-3 mb-2" id="parallelAgentsGrid"></div>
+
+  <div class="grid-2">
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Aggregated Multi-Agent Scores</h3>
+      <div style="height:260px;position:relative;">
+        <canvas id="parallelScoresChart"></canvas>
+      </div>
+    </div>
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Aggregated Ranking Table</h3>
+      <div id="parallelRankingTable" class="table-wrap"></div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/workflows.js') }}"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.WorkflowPages) window.WorkflowPages.initParallelization();
+});
+</script>
+{% endblock %}

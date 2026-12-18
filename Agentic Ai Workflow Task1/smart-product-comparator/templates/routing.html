@@ -1,0 +1,63 @@
+{% extends "index.html" %}
+{% block title %}Intelligent Routing — Smart Comparator{% endblock %}
+{% block page_heading %}Workflow 2: Intelligent Rule-Based Routing{% endblock %}
+{% block page_subtitle %}The Router Agent inspects keywords, category, and intent to dispatch ONLY the single most qualified specialist agent.{% endblock %}
+
+{% block content %}
+<div class="glass-card mb-2">
+  <h3 style="margin-top:0;">Ask a Product Comparison Question</h3>
+  <div class="flex-gap mb-2">
+    <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.setRouteQuery('Compare two smartphones based on camera quality.')">📱 Smartphone Camera</button>
+    <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.setRouteQuery('Which laptop is best for programming and software development?')">💻 Laptop Programming</button>
+    <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.setRouteQuery('Compare headphone battery life and noise cancellation.')">🎧 Headphone Battery</button>
+    <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.setRouteQuery('Which refrigerator consumes less electricity?')">🧊 Refrigerator Efficiency</button>
+    <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.setRouteQuery('Compare two office chairs for ergonomics and budget.')">🪑 Office Chairs (General)</button>
+  </div>
+  <div class="flex-gap">
+    <input type="text" id="routingQueryInput" style="flex:1;" placeholder="e.g., Which laptop is best for programming under 65000?" />
+    <button class="btn btn-primary" onclick="window.WorkflowPages.runRouting()">🧭 Route & Execute Agent</button>
+  </div>
+  <div id="routingErrorBox" class="mt-1"></div>
+</div>
+
+<div id="routingResultArea" style="display:none;">
+  <div class="grid-3 mb-2">
+    <div class="glass-card">
+      <div class="kpi-label">Detected Category</div>
+      <div class="kpi-value" style="font-size:1.3rem;" id="routeCat">--</div>
+      <div class="kpi-note" id="routeConf">--</div>
+    </div>
+    <div class="glass-card">
+      <div class="kpi-label">Selected Specialized Agent</div>
+      <div class="kpi-value" style="font-size:1.25rem;" id="routeAgent">--</div>
+      <div class="kpi-note">Only this specialist agent executed</div>
+    </div>
+    <div class="glass-card">
+      <div class="kpi-label">Detected Intent(s)</div>
+      <div id="routeIntents" class="flex-gap mt-1"></div>
+    </div>
+  </div>
+
+  <div id="routeAnswerBanner" class="winner-banner"></div>
+
+  <div class="grid-2">
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Matching Rules & Conditions</h3>
+      <div id="routeRulesList" class="flex-gap"></div>
+    </div>
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Specialist Agent Ranking</h3>
+      <div id="routeRankingTable" class="table-wrap"></div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/workflows.js') }}"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.WorkflowPages) window.WorkflowPages.initRouting();
+});
+</script>
+{% endblock %}

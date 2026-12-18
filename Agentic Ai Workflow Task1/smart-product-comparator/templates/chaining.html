@@ -1,0 +1,39 @@
+{% extends "index.html" %}
+{% block title %}Prompt Chaining — Smart Comparator{% endblock %}
+{% block page_heading %}Workflow 1: Sequential Prompt Chaining{% endblock %}
+{% block page_subtitle %}4 connected Python agents executing in sequence where every stage consumes the previous stage's structured output.{% endblock %}
+
+{% block content %}
+<div class="glass-card mb-2">
+  <div class="flex-between mb-1">
+    <div>
+      <h3 style="margin:0;">Run 4-Stage Prompt Chaining Pipeline</h3>
+      <p style="margin:0.25rem 0 0;color:#94a3b8;font-size:0.85rem;">
+        Product Information Analyzer → Feature Comparison Agent → Price & Value Agent → Final Recommendation Agent
+      </p>
+    </div>
+    <div class="flex-gap">
+      <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.loadPreset('smartphones')">Preset: 2 Smartphones</button>
+      <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.loadPreset('laptops')">Preset: 3 Laptops</button>
+      <button class="btn btn-outline btn-sm" onclick="window.WorkflowPages.loadPreset('cross')">Preset: Cross-Category</button>
+      <button class="btn btn-primary" onclick="window.WorkflowPages.runPromptChaining()">⛓️ Execute Prompt Chaining</button>
+    </div>
+  </div>
+  <div id="chainSelectedInfo" class="flex-gap mt-1"></div>
+  <div id="chainErrorBox" class="mt-1"></div>
+</div>
+
+<div id="chainResultsArea" style="display:none;">
+  <div id="chainFinalCard" class="winner-banner"></div>
+  <div id="chainStagesContainer" class="chain-pipeline"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/workflows.js') }}"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.WorkflowPages) window.WorkflowPages.initChaining();
+});
+</script>
+{% endblock %}

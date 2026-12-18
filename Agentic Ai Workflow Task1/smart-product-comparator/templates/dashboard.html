@@ -1,0 +1,62 @@
+{% extends "index.html" %}
+{% block title %}Dashboard — Smart Comparator{% endblock %}
+{% block page_heading %}Analytics Dashboard{% endblock %}
+{% block page_subtitle %}Live catalog metrics, category distribution, workflow endpoints, and recent comparisons.{% endblock %}
+
+{% block content %}
+<div class="grid-4 mb-2" id="dashboardKpis">
+  <div class="glass-card">
+    <div class="kpi-label">Total Products</div>
+    <div class="kpi-value" id="kpiProducts">--</div>
+    <div class="kpi-note">Illustrative JSON + Manual</div>
+  </div>
+  <div class="glass-card">
+    <div class="kpi-label">Categories</div>
+    <div class="kpi-value" id="kpiCategories">--</div>
+    <div class="kpi-note">Category-independent engine</div>
+  </div>
+  <div class="glass-card">
+    <div class="kpi-label">Saved Comparisons</div>
+    <div class="kpi-value" id="kpiComparisons">--</div>
+    <div class="kpi-note">Stored in local JSON history</div>
+  </div>
+  <div class="glass-card">
+    <div class="kpi-label">Agentic Workflows</div>
+    <div class="kpi-value">3</div>
+    <div class="kpi-note">Chaining • Routing • Parallel</div>
+  </div>
+</div>
+
+<div class="grid-2 mb-2">
+  <div class="glass-card">
+    <div class="flex-between mb-1">
+      <h3 style="margin:0;">Category Distribution</h3>
+      <span class="pill pill-teal">Dynamic Catalog</span>
+    </div>
+    <div style="height:260px;position:relative;">
+      <canvas id="categoryDistChart"></canvas>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h3 style="margin:0 0 0.75rem;">Available Agentic Workflows</h3>
+    <div id="workflowCardsContainer" style="display:flex;flex-direction:column;gap:0.75rem;"></div>
+  </div>
+</div>
+
+<div class="glass-card">
+  <div class="flex-between mb-1">
+    <h3 style="margin:0;">Recently Compared Products</h3>
+    <a href="/history" class="btn btn-outline btn-sm">View Full History →</a>
+  </div>
+  <div id="recentComparisonsContainer"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.loadDashboard) window.loadDashboard();
+});
+</script>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "index.html" %}
+{% block title %}Comparison History — Smart Comparator{% endblock %}
+{% block page_heading %}Comparison History{% endblock %}
+{% block page_subtitle %}Review past dynamic comparisons and workflow runs stored locally in data/history.json.{% endblock %}
+
+{% block content %}
+<div class="glass-card">
+  <div class="flex-between mb-2">
+    <h3 style="margin:0;">Saved Comparison Records</h3>
+    <button class="btn btn-outline btn-sm" onclick="window.loadHistoryPage()">↻ Refresh</button>
+  </div>
+  <div id="historyContainer"></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.loadHistoryPage) window.loadHistoryPage();
+});
+</script>
+{% endblock %}

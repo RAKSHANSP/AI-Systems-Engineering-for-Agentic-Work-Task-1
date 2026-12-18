@@ -1,0 +1,82 @@
+{% extends "index.html" %}
+{% block title %}Compare Products — Smart Comparator{% endblock %}
+{% block page_heading %}Dynamic Product Comparison{% endblock %}
+{% block page_subtitle %}Compare 2–4 predefined or manual products with customizable preference weights and Chart.js scoring visualizations.{% endblock %}
+
+{% block content %}
+<div class="glass-card mb-2">
+  <div class="flex-between mb-1">
+    <h3 style="margin:0;">1. Selected Products (2–4)</h3>
+    <div class="flex-gap">
+      <select id="quickAddProductSelect" style="width:260px;"></select>
+      <button class="btn btn-outline btn-sm" onclick="window.ComparisonPage.addFromSelect()">+ Add Selected</button>
+      <a href="/products" class="btn btn-outline btn-sm">Browse Catalog</a>
+    </div>
+  </div>
+  <div id="compareTrayChips" class="flex-gap mb-1"></div>
+  <div id="compareErrorBox"></div>
+</div>
+
+<div class="glass-card mb-2">
+  <h3 style="margin-top:0;">2. User Preference Weights & Budget</h3>
+  <div class="grid-4">
+    <div>
+      <label for="weightPrice">Price Importance (<span id="weightPriceVal">35</span>%)</label>
+      <input type="range" id="weightPrice" min="0" max="100" value="35" oninput="window.ComparisonPage.syncWeights()" />
+    </div>
+    <div>
+      <label for="weightPerf">Performance Importance (<span id="weightPerfVal">35</span>%)</label>
+      <input type="range" id="weightPerf" min="0" max="100" value="35" oninput="window.ComparisonPage.syncWeights()" />
+    </div>
+    <div>
+      <label for="weightFeat">Features Importance (<span id="weightFeatVal">30</span>%)</label>
+      <input type="range" id="weightFeat" min="0" max="100" value="30" oninput="window.ComparisonPage.syncWeights()" />
+    </div>
+    <div>
+      <label for="compareBudget">Budget Limit (₹, optional)</label>
+      <input type="number" id="compareBudget" min="0" placeholder="e.g., 60000" />
+    </div>
+  </div>
+  <div class="flex-between mt-2">
+    <span style="font-size:0.82rem;color:#94a3b8;" id="normalizedWeightPreview">Normalized automatically to 100% by scoring engine.</span>
+    <div class="flex-gap">
+      <label style="display:flex;align-items:center;gap:0.4rem;margin:0;cursor:pointer;">
+        <input type="checkbox" id="diffOnlyToggle" style="width:auto;" onchange="window.ComparisonPage.renderMatrixOnly()" />
+        Show Differences Only
+      </label>
+      <button class="btn btn-primary" onclick="window.ComparisonPage.runComparison()">🚀 Compare & Recommend</button>
+    </div>
+  </div>
+</div>
+
+<div id="compareResultsArea" style="display:none;">
+  <div id="compareWinnerBanner" class="winner-banner"></div>
+
+  <div class="grid-2 mb-2">
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Weighted Score Breakdown (Chart.js)</h3>
+      <div style="height:280px;position:relative;">
+        <canvas id="compareScoresChart"></canvas>
+      </div>
+    </div>
+    <div class="glass-card">
+      <h3 style="margin-top:0;">Ranked Results</h3>
+      <div id="compareRankingTable"></div>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h3 style="margin-top:0;">Dynamic Specification Matrix</h3>
+    <div id="compareMatrixTable" class="table-wrap"></div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/comparison.js') }}"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.ComparisonPage) window.ComparisonPage.init();
+});
+</script>
+{% endblock %}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Smart Product Comparison & Recommendation System{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-box">
+        <div class="brand-title">🛒 Smart Comparator</div>
+        <div class="brand-sub">Rule-Based Agentic Workflows • No LLM</div>
+      </div>
+
+      <nav class="nav-list">
+        <a class="nav-link {% if active_page == 'dashboard' %}active{% endif %}" href="/dashboard">📊 Dashboard</a>
+        <a class="nav-link {% if active_page == 'products' %}active{% endif %}" href="/products">🛍️ Browse Products</a>
+        <a class="nav-link {% if active_page == 'compare' %}active{% endif %}" href="/compare">⚖️ Compare Products</a>
+        <a class="nav-link {% if active_page == 'chaining' %}active{% endif %}" href="/chaining">⛓️ Prompt Chaining</a>
+        <a class="nav-link {% if active_page == 'routing' %}active{% endif %}" href="/routing">🧭 Intelligent Routing</a>
+        <a class="nav-link {% if active_page == 'parallelization' %}active{% endif %}" href="/parallelization">⚡ Parallelization</a>
+        <a class="nav-link {% if active_page == 'history' %}active{% endif %}" href="/history">🕒 Comparison History</a>
+        <a class="nav-link {% if active_page == 'about' %}active{% endif %}" href="/about">ℹ️ About Project</a>
+      </nav>
+
+      <div class="tray-widget">
+        <div class="flex-between mb-1">
+          <strong style="font-size:0.85rem;">Compare Tray</strong>
+          <span class="pill" id="trayCountBadge">0 / 4</span>
+        </div>
+        <div id="sidebarTrayList" style="font-size:0.78rem;color:#94a3b8;margin-bottom:0.65rem;">
+          Select 2–4 products to compare.
+        </div>
+        <div class="flex-gap">
+          <a href="/compare" class="btn btn-primary btn-sm" style="flex:1;">Compare</a>
+          <button type="button" class="btn btn-outline btn-sm" onclick="window.AppTray.clearTray()">Clear</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title">{% block page_heading %}Smart Product Comparison & Recommendation System{% endblock %}</h1>
+          <p class="page-subtitle">{% block page_subtitle %}100% Local Rule-Based Python Engine • Prompt Chaining • Routing • ThreadPool Parallelization{% endblock %}</p>
+        </div>
+        <div class="flex-gap">
+          <span class="pill pill-teal">🔒 Offline Rule-Based AI</span>
+          <span class="pill">Flask REST API</span>
+        </div>
+      </header>
+
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,55 @@
+{% extends "index.html" %}
+{% block title %}About Project — Smart Comparator{% endblock %}
+{% block page_heading %}About This Architecture{% endblock %}
+{% block page_subtitle %}100% Rule-Based Agentic Workflow Application built with Python, Flask, HTML5/CSS3/JS, and Chart.js — Zero external LLMs.{% endblock %}
+
+{% block content %}
+<div class="grid-2 mb-2">
+  <div class="glass-card">
+    <h3 style="margin-top:0;">Core Architecture</h3>
+    <p style="color:#cbd5e1;line-height:1.6;">
+      The <strong>Smart Product Comparison & Recommendation System</strong> implements three distinct
+      agentic workflow patterns purely with modular Python logic, rule-based routing, unit-normalized
+      dynamic comparison, and weighted multi-criteria scoring:
+    </p>
+    <ul style="color:#cbd5e1;line-height:1.7;">
+      <li><strong>Workflow 1 — Prompt Chaining:</strong> 4 sequential Python agents passing structured dictionaries forward.</li>
+      <li><strong>Workflow 2 — Intelligent Routing:</strong> Rule-based query classifier dispatching to 1 of 5 category/general specialist agents.</li>
+      <li><strong>Workflow 3 — Parallelization:</strong> 3 independent agents executed concurrently via <code>concurrent.futures.ThreadPoolExecutor</code> and combined by a Result Aggregator.</li>
+    </ul>
+  </div>
+
+  <div class="glass-card">
+    <h3 style="margin-top:0;">Strict Integrity & Grounding Rules</h3>
+    <ul style="color:#cbd5e1;line-height:1.7;">
+      <li><strong>Zero External LLMs:</strong> No Gemini, OpenAI, Claude, or external AI APIs or API keys.</li>
+      <li><strong>Category-Independent Engine:</strong> Supports Smartphones, Laptops, Headphones, Home Appliances, Furniture, and any custom category.</li>
+      <li><strong>No Fabricated Data:</strong> Missing specifications, prices, or ratings are marked <code>Not provided</code> and excluded from averages.</li>
+      <li><strong>Illustrative Sample Data:</strong> Built-in JSON catalog prices and ratings are clearly labeled as illustrative sample data.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="glass-card">
+  <h3 style="margin-top:0;">Flask REST API Endpoints</h3>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr><th>Method</th><th>Endpoint</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>GET</td><td><code>/api/dashboard</code></td><td>Catalog KPIs, category distribution, recent comparisons</td></tr>
+        <tr><td>GET</td><td><code>/api/products</code></td><td>List/filter/search predefined & manual products</td></tr>
+        <tr><td>GET</td><td><code>/api/products/categories</code></td><td>List categories and counts</td></tr>
+        <tr><td>GET</td><td><code>/api/products/&lt;product_id&gt;</code></td><td>Retrieve single product details</td></tr>
+        <tr><td>POST</td><td><code>/api/products/manual</code></td><td>Validate and store a custom manual product</td></tr>
+        <tr><td>POST</td><td><code>/api/compare</code></td><td>Dynamic category-independent comparison & weighted scoring</td></tr>
+        <tr><td>POST</td><td><code>/api/workflows/prompt-chaining</code></td><td>Execute 4-stage sequential Prompt Chaining workflow</td></tr>
+        <tr><td>POST</td><td><code>/api/workflows/routing</code></td><td>Route natural-language query to 1 specialized agent</td></tr>
+        <tr><td>POST</td><td><code>/api/workflows/parallelization</code></td><td>Run 3 concurrent ThreadPoolExecutor workers + aggregator</td></tr>
+        <tr><td>GET / DELETE</td><td><code>/api/history</code></td><td>Retrieve or delete saved comparison records</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

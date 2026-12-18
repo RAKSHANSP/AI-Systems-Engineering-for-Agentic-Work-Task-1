@@ -1,0 +1,275 @@
+{
+  "history": [
+    {
+      "id": "cmp-03ff51448f",
+      "timestamp": "2026-12-18T10:47:54.572671+00:00",
+      "workflow": "Dynamic Comparison",
+      "product_names": [
+        "Dell Inspiron 15 3530 (Sample)",
+        "HP Pavilion 15 Ryzen 5 (Sample)"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "weights": {
+        "price": 35.0,
+        "performance": 35.0,
+        "features": 30.0
+      },
+      "budget": null,
+      "recommended_product": "Dell Inspiron 15 3530 (Sample)",
+      "ranked_products": [
+        {
+          "product_id": "lp-dell-inspiron-15",
+          "product_name": "Dell Inspiron 15 3530 (Sample)",
+          "category": "Laptops",
+          "price": 56990.0,
+          "rating": 4.3,
+          "price_score": 95.0,
+          "performance_score": 80.8,
+          "feature_score": 91.2,
+          "overall_score": 88.89,
+          "missing_fields": [],
+          "budget_status": "No budget set",
+          "rank": 1
+        },
+        {
+          "product_id": "lp-hp-pavilion-15",
+          "product_name": "HP Pavilion 15 Ryzen 5 (Sample)",
+          "category": "Laptops",
+          "price": 58490.0,
+          "rating": 4.4,
+          "price_score": 55.0,
+          "performance_score": 79.6,
+          "feature_score": 81.58,
+          "overall_score": 71.58,
+          "missing_fields": [],
+          "budget_status": "No budget set",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "cmp-2a39c08db3",
+      "timestamp": "2026-12-18T10:39:04.275101+00:00",
+      "workflow": "Prompt Chaining",
+      "product_names": [
+        "Dell Inspiron 15 3530 (Sample)",
+        "Lenovo IdeaPad Slim 5 (Sample)",
+        "ASUS TUF Gaming F15 (Sample)"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "weights": {
+        "price": 35.0,
+        "performance": 35.0,
+        "features": 30.0
+      },
+      "budget": null,
+      "recommended_product": "Dell Inspiron 15 3530 (Sample)",
+      "ranked_products": [
+        {
+          "product_id": "lp-dell-inspiron-15",
+          "product_name": "Dell Inspiron 15 3530 (Sample)",
+          "category": "Laptops",
+          "price": 56990.0,
+          "rating": 4.3,
+          "price_score": 95.0,
+          "performance_score": 70.8,
+          "feature_score": 93.51,
+          "overall_score": 86.08,
+          "missing_fields": [],
+          "budget_status": "No budget set",
+          "rank": 1
+        },
+        {
+          "product_id": "lp-lenovo-ideapad-slim5",
+          "product_name": "Lenovo IdeaPad Slim 5 (Sample)",
+          "category": "Laptops",
+          "price": 62990.0,
+          "rating": 4.6,
+          "price_score": 73.18,
+          "performance_score": 75.27,
+          "feature_score": 87.08,
+          "overall_score": 78.08,
+          "missing_fields": [],
+          "budget_status": "No budget set",
+          "rank": 2
+        },
+        {
+          "product_id": "lp-asus-tuf-f15",
+          "product_name": "ASUS TUF Gaming F15 (Sample)",
+          "category": "Laptops",
+          "price": 67990.0,
+          "rating": 4.5,
+          "price_score": 55.0,
+          "performance_score": 88.8,
+          "feature_score": 86.58,
+          "overall_score": 76.3,
+          "missing_fields": [],
+          "budget_status": "No budget set",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "id": "cmp-e0d1fc860b",
+      "timestamp": "2026-12-18T10:38:37.159523+00:00",
+      "workflow": "Parallelization",
+      "product_names": [
+        "Dell Inspiron 15 3530 (Sample)",
+        "Lenovo IdeaPad Slim 5 (Sample)",
+        "ASUS TUF Gaming F15 (Sample)"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "weights": {
+        "price": 35.0,
+        "performance": 35.0,
+        "features": 30.0
+      },
+      "budget": null,
+      "recommended_product": "Dell Inspiron 15 3530 (Sample)",
+      "ranked_products": [
+        {
+          "rank": 1,
+          "product_name": "Dell Inspiron 15 3530 (Sample)",
+          "overall_score": 86.08,
+          "price_formatted": "₹56,990",
+          "budget_status": "No budget set",
+          "price_score": 95.0,
+          "performance_score": 70.8,
+          "feature_quality_score": 93.51,
+          "tier": "Balanced Performance",
+          "advantages": [
+            "Includes: 120Hz Anti-Glare Display",
+            "Includes: Full-size Numeric Keyboard",
+            "Includes: USB-C + HDMI + SD Reader"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        },
+        {
+          "rank": 2,
+          "product_name": "Lenovo IdeaPad Slim 5 (Sample)",
+          "overall_score": 78.08,
+          "price_formatted": "₹62,990",
+          "budget_status": "No budget set",
+          "price_score": 73.18,
+          "performance_score": 75.27,
+          "feature_quality_score": 87.08,
+          "tier": "Balanced Performance",
+          "advantages": [
+            "Includes: Aluminum Chassis",
+            "Includes: FHD IR Camera + Privacy Shutter",
+            "Includes: 2x USB-C Full Function"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        },
+        {
+          "rank": 3,
+          "product_name": "ASUS TUF Gaming F15 (Sample)",
+          "overall_score": 76.3,
+          "price_formatted": "₹67,990",
+          "budget_status": "No budget set",
+          "price_score": 55.0,
+          "performance_score": 88.8,
+          "feature_quality_score": 86.58,
+          "tier": "High Performance",
+          "advantages": [
+            "Includes: Dedicated RTX 3050 GPU",
+            "Includes: Dual Empty RAM/SSD Expansion",
+            "Includes: 90Wh High-Capacity Battery"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmp-0e832bc56b",
+      "timestamp": "2026-12-18T10:13:53.205933+00:00",
+      "workflow": "Parallelization",
+      "product_names": [
+        "Dell Inspiron 15 3530 (Sample)",
+        "Lenovo IdeaPad Slim 5 (Sample)",
+        "ASUS TUF Gaming F15 (Sample)"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "weights": {
+        "price": 35.0,
+        "performance": 35.0,
+        "features": 30.0
+      },
+      "budget": null,
+      "recommended_product": "Dell Inspiron 15 3530 (Sample)",
+      "ranked_products": [
+        {
+          "rank": 1,
+          "product_name": "Dell Inspiron 15 3530 (Sample)",
+          "overall_score": 86.08,
+          "price_formatted": "₹56,990",
+          "budget_status": "No budget set",
+          "price_score": 95.0,
+          "performance_score": 70.8,
+          "feature_quality_score": 93.51,
+          "tier": "Balanced Performance",
+          "advantages": [
+            "Includes: 120Hz Anti-Glare Display",
+            "Includes: Full-size Numeric Keyboard",
+            "Includes: USB-C + HDMI + SD Reader"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        },
+        {
+          "rank": 2,
+          "product_name": "Lenovo IdeaPad Slim 5 (Sample)",
+          "overall_score": 78.08,
+          "price_formatted": "₹62,990",
+          "budget_status": "No budget set",
+          "price_score": 73.18,
+          "performance_score": 75.27,
+          "feature_quality_score": 87.08,
+          "tier": "Balanced Performance",
+          "advantages": [
+            "Includes: Aluminum Chassis",
+            "Includes: FHD IR Camera + Privacy Shutter",
+            "Includes: 2x USB-C Full Function"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        },
+        {
+          "rank": 3,
+          "product_name": "ASUS TUF Gaming F15 (Sample)",
+          "overall_score": 76.3,
+          "price_formatted": "₹67,990",
+          "budget_status": "No budget set",
+          "price_score": 55.0,
+          "performance_score": 88.8,
+          "feature_quality_score": 86.58,
+          "tier": "High Performance",
+          "advantages": [
+            "Includes: Dedicated RTX 3050 GPU",
+            "Includes: Dual Empty RAM/SSD Expansion",
+            "Includes: 90Wh High-Capacity Battery"
+          ],
+          "disadvantages": [
+            "No major feature or quality omissions noted"
+          ]
+        }
+      ]
+    }
+  ]
+}
